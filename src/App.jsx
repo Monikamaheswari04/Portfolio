@@ -69,6 +69,13 @@ export default function Portfolio() {
       live: "https://e-commerce-dashboard-b5gb.vercel.app/",
     },
     {
+      title: "Retail-Sales-BI-Dashboard",
+      desc:
+        "Built an interactive Retail Sales BI Dashboard using Python, Pandas, Plotly, and Dash to analyze sales trends, KPIs, and business performance with real-time filters.",
+      github: "https://github.com/Monikamaheswari04/E-commerce-Dashboard",
+      
+    },
+    {
       title: "Campus Drive Management System",
       desc:
         "A Django-based Campus Drive Management System that manages company drives, student registrations, and resume uploads with full admin control.",

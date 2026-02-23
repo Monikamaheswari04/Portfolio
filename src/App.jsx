@@ -3,7 +3,7 @@ import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 
 
-import profilePic from "./assets/profile.jpeg";
+import profilePic from "./assets/moni.jpeg";
 export default function Portfolio() {
   const [menuOpen, setMenuOpen] = useState(false);
 

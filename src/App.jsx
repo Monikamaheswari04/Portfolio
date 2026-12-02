@@ -72,7 +72,7 @@ export default function Portfolio() {
       title: "Retail-Sales-BI-Dashboard",
       desc:
         "Built an interactive Retail Sales BI Dashboard using Python, Pandas, Plotly, and Dash to analyze sales trends, KPIs, and business performance with real-time filters.",
-      github: "https://github.com/Monikamaheswari04/E-commerce-Dashboard",
+      github: "https://github.com/Monikamaheswari04/Retail-Sales-BI-Dashboard",
       
     },
     {
